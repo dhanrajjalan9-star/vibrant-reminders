@@ -1,0 +1,9 @@
+{
+  "name": "vibrant-reminders",
+  "version": "1.0.0",
+  "description": "Daily task reminder bot for Vibrant Clothing Co.",
+  "type": "module",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0"
+  }
+}
